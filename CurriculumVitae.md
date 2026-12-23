@@ -207,6 +207,10 @@ References Available upon request.
 
 # Professional Service
 
+- **College of Science and Technology (CST) Tenure and Promotion Committee**, Florida A&M University
+  - Department of Mathematics representative, 2026–2027
+  - Committee member, 2025–2026
+
 - **Judge**, 2026 Undergraduate Research Symposium, Florida A&M University, April 8, 2026
   - Participated as a judge for undergraduate research presentations
   - Contributed professional evaluation and feedback in support of student scholarship
